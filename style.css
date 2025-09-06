@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body{
+    font-family: "inter", sans-serif;
+    color: black;
+    line-height: 1.5;
+}
+
+.container{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.main-header{
+    background-color: rgb(5, 117, 161);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    font-family: "inter", sans-serif ;
+}
+
+.logo{
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+}
+
+.main-header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+}
+
+.main-nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    padding: 4px 6px;
+}
+
+.main{
+    background-color: rgb(169, 169, 169);
+    padding: 20px 30px;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    font-family: "inter", sans-serif;
+}
+
+.box-1{
+    background-color: rgb(94, 94, 94);
+    padding: 50px;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.box-2{
+    background-color: rgb(94, 94, 94);
+    padding: 50px;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.box-3{
+    background-color: rgb(94, 94, 94);
+    padding: 50px;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.side{
+    background-color:  rgb(94, 94, 94);
+    border-radius: 20px;
+    margin: 20px;
+    padding: 20px 5px;
+}
+
+.aside-1{
+    background-color: whitesmoke;
+    margin: 30px;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.aside-2{
+    background-color: whitesmoke;
+    margin: 30px;
+    padding: 30px;
+     border-radius: 15px;
+}
+
+.aside-3{
+    background-color: whitesmoke;
+    margin: 30px;
+    padding: 30px;
+     border-radius: 15px;
+}
+
+
+
+.footer{
+    background-color:rgb(92, 91, 91);
+    color: white;
+    padding: 40px;
+    font-size: 15px;
+}
